@@ -23,7 +23,9 @@ validate-yaml: false
 csl: apa-cv.csl
 ---
 
-# Employment
+# Employment 
+UCLA B.S. Statistics/Data Science \hfill 2023-2027 \newline
+Minor in Data Science Engineering
 
 # Education
 
